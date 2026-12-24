@@ -4,7 +4,7 @@ Second time doing hardware! Made for Hack Club Advent
 
 A 555 LED chaser that flashes 10 LEDs in a circle on a gingerbread-shaped PCB to make a tree ornament!
 ## Bill of Materials
-**Total:** $23.74
+**Total:** $11.99
 
 | Part    | Cost |
 | -------- | ------- |
